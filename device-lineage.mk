@@ -85,6 +85,9 @@ $(call soong_config_set,qtidisplay,drmpp,true)
 $(call soong_config_set,qtidisplay,gralloc4,true)
 $(call soong_config_set,qtidisplay,gralloc_handle_has_reserved_size,true)
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 # GPS
 PRODUCT_PACKAGES += \
     flp.conf
