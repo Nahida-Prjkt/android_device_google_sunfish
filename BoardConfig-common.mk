@@ -220,3 +220,7 @@ BOARD_SUPER_PARTITION_ERROR_LIMIT := 9231663104
 -include vendor/google_devices/sunfish/proprietary/BoardConfigVendor.mk
 
 include device/google/sunfish/BoardConfigLineage.mk
+
+# Props
+DEVICE_PATH := device/google/sunfish
+TARGET_SYSTEM_PROP := $(DEVICE_PATH)/system.prop
